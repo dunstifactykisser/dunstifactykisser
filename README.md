@@ -2,6 +2,8 @@
   **homophobes, transphobes, rasists, antis, ableists**
  
  ***<3***
+ 
+ <img src="https://i.pinimg.com/736x/de/4f/ae/de4faef93978434e59cb3e50eb61ce0f.jpg" width="600" />
 <!--
 **dunstifactykisser/dunstifactykisser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

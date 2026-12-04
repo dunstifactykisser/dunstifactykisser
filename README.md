@@ -1,3 +1,5 @@
+
+
 <div align="center">
  
 <details>
@@ -10,10 +12,11 @@
   
  ***<3***
   <p align="left">
-   <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" width="300" />
+     <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" width="400" /> <img src="[![pixiz-04-12-2026-12-28-07.gif](https://i.postimg.cc/y8rzxbBp/pixiz-04-12-2026-12-28-07.gif)](https://postimg.cc/mPMn6VP7)" width="500" />
+
    
  <p align="center">
-   <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="600" />
+   <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="800" />
   
   
  <p align="right">

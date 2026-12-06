@@ -11,6 +11,7 @@
   
  ***<3***
 
+<p align="right">
 <img width="500" height="150" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />
 
  <p align="center">

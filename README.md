@@ -6,7 +6,7 @@
   
   DNI: homophobes, transphobes, antis, ableists, sexists, rasists, nazis, people under 13
   
-  if im not answering, i may be sleep/busy!
+  w2i, if im not answering, i may be sleep/busy or just dont know how to answer u!
 
   **RU/ENG**
 

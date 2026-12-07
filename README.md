@@ -28,7 +28,8 @@
   ♥︶︶︶ ⊹ ︶︶︶ ୨♡୧ ︶︶︶ ⊹ ︶︶︶♥
   
  <p align="center">
-   <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="700" />
+  <img width="1000" alt="Bez_nazvania75_20261203174224" src="https://github.com/user-attachments/assets/4ce41643-b071-44d4-a8f2-4ff60a393006" />
+
    
 <div align="center">
 hi

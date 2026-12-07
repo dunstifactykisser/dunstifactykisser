@@ -1,13 +1,15 @@
-
 <div align="center">
 
 <details>
 <summary>♥ 9-6 ♥</summary>
+
   
   DNI: homophobes, transphobes, antis, ableists, sexists, rasists, nazis, people under 13
   
-  if im not answering, i may be sleep
-/busy!
+  if im not answering, i may be sleep/busy!
+
+  **RU/ENG**
+
 </details>
  <div align="center">
 

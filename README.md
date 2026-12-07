@@ -2,7 +2,7 @@
 <div align="center">
 
 <details>
-<summary>9-6</summary>
+<summary>♥ 9-6 ♥</summary>
   
   DNI: homophobes, transphobes, antis, ableists, sexists, rasists, nazis, people under 13
   
@@ -21,6 +21,9 @@
 <img width="45%" height="300" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />
   </p>
   <br clear="all" />
+
+  <div align="center">
+  ♥︶︶︶ ⊹ ︶︶︶ ୨♡୧ ︶︶︶ ⊹ ︶︶︶♥
   
  <p align="center">
    <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="700" />

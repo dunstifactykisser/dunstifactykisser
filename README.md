@@ -22,7 +22,7 @@
   </p>
   <br clear="all" />
 
-<img width="150" height="20" alt="0084-agender" src="https://github.com/user-attachments/assets/7562f21d-8f55-46c1-819c-8b6de5e494bb" />
+<img width="700" alt="0084-agender" src="https://github.com/user-attachments/assets/7562f21d-8f55-46c1-819c-8b6de5e494bb" />
 
   <div align="center">
   ♥︶︶︶ ⊹ ︶︶︶ ୨♡୧ ︶︶︶ ⊹ ︶︶︶♥

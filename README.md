@@ -18,7 +18,7 @@
      <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="right" width="25%" height="200" />
    <p align="center">
      <br><br>
-<img width="45%" height="300" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />
+<img width="45%" height="200" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />
   </p>
   <br clear="all" />
 
@@ -28,7 +28,7 @@
   ♥︶︶︶ ⊹ ︶︶︶ ୨♡୧ ︶︶︶ ⊹ ︶︶︶♥
   
  <p align="center">
-  <img width="1000" alt="Bez_nazvania75_20261203174224" src="https://github.com/user-attachments/assets/4ce41643-b071-44d4-a8f2-4ff60a393006" />
+  <img width="700" alt="Bez_nazvania75_20261203174224" src="https://github.com/user-attachments/assets/4ce41643-b071-44d4-a8f2-4ff60a393006" />
 
    
 <div align="center">

@@ -2,24 +2,32 @@
 <div align="center">
 
 <details>
-  <summary>DNI</summary>
+<summary>9-6</summary>
   
-  homophobes, transphobes, antis, ableists, sexists, rasists, nazis, people under 13
+  DNI: homophobes, transphobes, antis, ableists, sexists, rasists, nazis, people under 13
+  
+  if im not answering, i may be sleep
+/busy!
 </details>
- 
  <div align="center">
-  
- ***<3***
- <p align="center">
-   <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="left" width="300" /> 
-     <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="right" width="300" />
-  </p>
-     
-<p align="center">
-<img width="500" height="150" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />
+
+  <img width="800" alt="Bez_nazvania76_20261207173729" src="https://github.com/user-attachments/assets/1b80710c-e494-4423-af8b-d4e7290ea278" />
 
  <p align="center">
-   <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="800" />
+   <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="left" width="25%" height="200" /> 
+     <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="right" width="25%" height="200" />
+   <p align="center">
+     <br><br>
+<img width="45%" height="300" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />
+  </p>
+  <br clear="all" />
+  
+ <p align="center">
+   <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="700" />
+
+   
+<div align="center">
+hi
   
 <!--
 **dunstifactykisser/dunstifactykisser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

@@ -14,8 +14,8 @@
   <img width="1000" alt="Bez_nazvania76_20261207173729" src="https://github.com/user-attachments/assets/1b80710c-e494-4423-af8b-d4e7290ea278" />
 
  <p align="center">
-   <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="left" width="25%" height="200" /> 
-     <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="right" width="25%" height="200" />
+ <img width="25%" height="200" align="left" alt="image" src="https://github.com/user-attachments/assets/88ffe28b-8b45-43ad-95ba-84a0300427ad"  />
+     <img width="25%" height="200" align="right" alt="image" src="https://github.com/user-attachments/assets/e4702b30-d6f5-4161-892f-7cf798134e95" />
    <p align="center">
      <br><br>
 <img width="35%" height="200" alt="pixiz-04-12-2026-12-28-07" src="https://github.com/user-attachments/assets/cf7dd94a-7f60-439f-8d53-58411b0ae211" />

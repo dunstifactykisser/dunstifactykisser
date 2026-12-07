@@ -16,10 +16,12 @@
 
  <p align="center">
    <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="800" />
-  
-  
- <p align="right">
-   <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" width="300" />
+
+  <p align="center">
+   <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="left" width="300" /> 
+     <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="right" width="300" />
+  </p>
+     
   
 <!--
 **dunstifactykisser/dunstifactykisser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

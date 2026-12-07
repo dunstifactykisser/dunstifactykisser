@@ -11,7 +11,7 @@
 </details>
  <div align="center">
 
-  <img width="800" alt="Bez_nazvania76_20261207173729" src="https://github.com/user-attachments/assets/1b80710c-e494-4423-af8b-d4e7290ea278" />
+  <img width="1000" alt="Bez_nazvania76_20261207173729" src="https://github.com/user-attachments/assets/1b80710c-e494-4423-af8b-d4e7290ea278" />
 
  <p align="center">
    <img src="https://i.postimg.cc/cHHBDGwy/Bez-nazvania75-20261203175626.png" align="left" width="25%" height="200" /> 
@@ -24,7 +24,6 @@
   
  <p align="center">
    <img src="https://i.postimg.cc/PJhc9ZF6/photo-2026-12-03-18-07-04.jpg" width="700" />
-
    
 <div align="center">
 hi

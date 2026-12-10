@@ -9,8 +9,10 @@
   w2i, if im not answering, i may be sleep/busy or just dont know how to answer u!
 
   **RU/ENG**
-
 </details>
+
+---
+
  <div align="center">
 
   <img width="1000" alt="Bez_nazvania76_20261207173729" src="https://github.com/user-attachments/assets/1b80710c-e494-4423-af8b-d4e7290ea278" />
